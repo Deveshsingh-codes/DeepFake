@@ -1,0 +1,38 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+logs/
+reports/
+data/temp/
+data/uploads/
+data/history/
+data/truthlens.sqlite3
+data/*.sqlite3
+data/settings.json
+data/models/**/*.onnx
+# Python environments
+.venv312/
+
+# Temporary/session files
+:memory:.ses
+
+# AI model artifacts
+*.onnx
+
+# Local database
+data/truthlens.sqlite3
+data/*.sqlite3
+
+# Local model artifacts
+data/models/**/*.onnx
+
+# Local/generated sample media
+data/samples/*.pdf
+data/samples/*.png
+data/samples/*.jpg
+data/samples/*.jpeg
+data/samples/*.mp4
+data/samples/*.mov

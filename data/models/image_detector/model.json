@@ -1,0 +1,25 @@
+{
+  "model_file": "model_int8.onnx",
+  "download_url": "https://huggingface.co/onnx-community/deepfake_vs_real_image_detection-ONNX/resolve/main/onnx/model_int8.onnx?download=true",
+  "sha256": "2b1dbf5051df2fc030eaaa9e8a93ad6e05e0746d4c11c50e79499f01e8c345ed",
+  "input_size": [
+    224,
+    224
+  ],
+  "mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "fake_label_index": 1,
+  "labels": [
+    "Real",
+    "Fake"
+  ],
+  "license": "Apache-2.0"
+}
